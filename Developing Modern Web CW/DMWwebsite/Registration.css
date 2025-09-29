@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  
+  
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+      
+    }
+
+    .form-container form{
+         background: #fff;          
+        padding: 25px 35px;       
+        border-radius: 12px;       
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+        width: 400px;              
+        font-family: Arial, sans-serif;
+    }
+
+.form-container h2 {
+  text-align: center;
+  color: #d2952d;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #d2952d;
+}
+
+input[type="date"],
+input[type="text"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.facilities {
+  margin-bottom: 18px;
+}
+
+.facilities label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-weight: normal;
+  color: #d2952d;
+}
+
+.facilities input {
+  margin-right: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e8ac3c;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #cf922f;
+}

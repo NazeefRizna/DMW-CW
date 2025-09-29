@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint Form</title>
+  <link href="complaint.css" rel="stylesheet">
+  <link href="header.css" rel="stylesheet">
+  
+</head>
+<body>
+   <header>
+      <img src="logo.png" height="100px" width="150px">
+      <h1 class="head-title">OkinReach Hotel and Banquets</h1>
+      <br>
+      <ul>
+        <li><a href="myHOMEPAGE.html" class="links">Home</a></li>
+        <li><a href="aboutus.html" class="links">Our Hotel</a></li>
+        <li><a href="feedback.html" class="links">Feedback</a></li>
+        <li><a href="ViewRoom.html" class="links">Rooms and Rates</a></li>
+        <li><a href="contactus.html" class="links">Contact Us</a></li>
+        <li><a href="complaint.html" class="links">Complain</a></li>
+        <li><a href="update prof html.html" class="links">My Profile</a></li>
+      </ul>
+   </header>
+
+  <div class="form-container">
+    <div>
+      
+      <form id="complaintForm" onsubmit="return checkFields()" action="feedback.php" method="post">
+        <h2>Make a Feedback</h2>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <label for="details">Feedback</label>
+        <textarea id="details" name="details" placeholder="Describe your Feedback..."></textarea>
+
+        <button type="submit" class="btn">Submit Feedback</button>
+      </form>
+    </div>
+  </div>
+   
+  <script>
+    function checkFields()
+    {
+      let name =document.getElementById('name').value.trim();
+      let email = document.getElementById('email').value.trim();
+      let feedback = document.getElementById('details').value.trim();
+
+    if(name ==""|| email == ""|| feedback == "")
+    {
+      alert("Please enter all the fields");
+      return false;
+    }
+    else
+    {
+      return true;
+    }
+    }
+  </script>
+</body>
+</html>

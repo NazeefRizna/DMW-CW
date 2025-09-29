@@ -1,0 +1,99 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="BookingPagecss.css" rel="stylesheet">
+    <link href="header.css" rel="stylesheet">
+    
+</head>
+<body>
+   <header>
+
+      <img src="logo.png" height="100px" width="150px">
+
+        
+        <h1 class="head-title">OkinReach Hotel and Banquets</h1>
+        
+        <br>
+        
+            <ul>
+                <li><a href="myHOMEPAGE.html" class="links">Home</a></li>
+                <li><a href="aboutus.html" class="links">Our Hotel</a></li>
+                <li><a href="feedback.html" class="links">Feedback</a></li>
+                <li><a href="ViewRoom.html" class="links">Rooms and Rates</a></li>
+                <li><a href="contactus.html" class="links">Contact Us</a></li>
+                <li><a href="complaint.html" class="links">Complain</a></li>
+                <li><a href="update prof html.html" class="links">My Profile</a></li>
+            </ul>
+      
+        
+    </header>
+    <div class="bookingform">
+    <form action="bookingpage.php" method="post" onsubmit="return checkForm()">
+        <label for="arrival"  >Arrival Date</label>
+        <input id="arrival" name="arrival" type="date" ><br><br>
+        <label for="leaving" id="leavinglabel">Leaving Date</label>
+        <input id="leaving" name="leaving" type="date"><br><br>
+        <label for="RoomType">Room Type</label>
+        <select name="roomType">
+            <option>-Select Room-</option>
+            <option name="standard">Standard Room</option>
+            <option name="Premium">Premium Room</option>
+            <option name="standard">Deluxe Room</option>
+        </select>
+        <br><br>
+        <label for="noOfPeople">No. of Rooms</label>
+        <input type="number" id="noOfPeople" name="noOfRoom"><br><br>
+        <label>Facilities Required</label><br>
+        <div class="checkbox-group">
+        <label class="check"><input type="checkbox" id="option1" name="option1" value="yes"> Swimming Pool</label>
+        <label class="check"><input type="checkbox" id="option2" name="option2" value="yes"> Food</label>
+        <label class="check"><input type="checkbox" id="option3" name="option3" value="yes"> Wi-Fi</label>
+        <label class="check"><input type="checkbox" id="option4" name="option4" value="yes"> Gym</label>
+        <br>
+        <button id="submitbtn">Next</button>
+        </div>
+    </form>
+
+    
+    <script>
+  
+
+    function checkForm()
+    {
+    let arrival = document.getElementById("arrival").value;
+    let leaving = document.getElementById("leaving").value;
+    let roomType = document.querySelector("select").value;
+    let noOfPeople = document.getElementById("noOfPeople").value;
+
+    
+    if (arrival === "" || leaving === "" || roomType === "-Select Room-" || noOfPeople === "") {
+      alert("Please Enter all fields");
+      return false;
+    }
+
+    
+    else if (new Date(arrival) >= new Date(leaving)) {
+      alert("Please enter valid Leaving date");
+      return false;
+    }
+
+    
+    else if (noOfPeople <= 0) {
+      alert(" Number of rooms must be at least 1.");
+      return false;
+    }
+
+  else{ 
+    alert(" Booking details saved! Proceeding to next step...");
+    return true;
+  }
+}
+
+
+</script>
+
+</div>
+</body>
+</html>

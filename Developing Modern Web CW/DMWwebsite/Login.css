@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header styles (same as you wrote, added small tweak for mobile) */
+header {
+  text-align: center;
+  font-family: Copperplate, Papyrus, fantasy;
+  background-color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+header ul {
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+  list-style: none;
+  margin-top: 10px;
+}
+
+header ul li::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: black;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+
+header ul li:hover::after {
+  width: 100%;
+}
+
+.links {
+  text-decoration: none;
+  color: rgb(233, 183, 90);
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Login container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: #f9f9f9;
+}
+
+/* Login form */
+.login-form {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  width: 320px;
+  text-align: center;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  color: rgb(233, 183, 90);
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: bold;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.input-group input:focus {
+  border: 1px solid rgb(233, 183, 90);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  background: rgb(233, 183, 90);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: rgb(200, 150, 70);
+}
+
+/* Sign up link */
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-text a {
+  color: rgb(233, 183, 90);
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}

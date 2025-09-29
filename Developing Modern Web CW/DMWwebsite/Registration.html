@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="register css.css"> 
+  <link href="header.css" rel="stylesheet">
+</head>
+<body>
+
+
+
+ 
+  <div class="container">
+    <h2>Register</h2>
+
+   
+    <form id="updateForm" method="POST" action="CustomerRegister.php" onsubmit="return checkFields()">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name"  >
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone"  name="phone"placeholder="Enter your phone number" >
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email"  name ="email" placeholder="Enter your email" >
+
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" placeholder="Enter a username" >
+
+      <label for="passwd">Password</label>
+      <input type="password" id="passwd" name="passwd" placeholder="Enter password" >
+
+      <label for="cpasswd">Confirm Password</label>
+      <input type="password" id="cpasswd" name="cpasswd" placeholder="Confirm password" >
+      
+
+      <button type="submit" >Register</button>
+ 
+    </form>
+  </div>
+  <script>
+    //variables
+    let password;
+    let cpassword;
+    let name;
+    let phone;
+    let email;
+    let username;
+
+    
+    function checkFields()
+    {
+      name=document.getElementById('name').value;
+      phone = document.getElementById('phone').value;
+      email = document.getElementById('email').value;
+      username = document.getElementById('username').value;
+      password = document.getElementById('passwd').value;
+      cpassword = document.getElementById('cpasswd').value;
+      
+    if(name==""||phone==""||email ==""||username == ""|| password == "" ||cpassword == "")
+    {
+      alert("Please enter all fields");
+      return false;
+    }
+    else {
+    if(password == cpassword)
+    {
+      return true;
+    }
+    else
+    {
+      alert("Please Check password");
+      return false;
+    }
+    }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - OkinReach Hotel and Banquets</title>
+  <link rel="stylesheet" href="about us.css">
+  <link rel="stylesheet" href="header.css">
+ 
+</head>
+<body>
+<header>
+
+      <img src="logo.png" height="100px" width="150px">
+
+        
+        <h1 class="head-title">OkinReach Hotel and Banquets</h1>
+        
+        <br>
+        
+            <ul>
+                <li><a href="myHOMEPAGE.html" class="links">Home</a></li>
+                <li><a href="aboutus.html" class="links">Our Hotel</a></li>
+                <li><a href="feedback.html" class="links">Feedback</a></li>
+                <li><a href="ViewRoom.html" class="links">Rooms and Rates</a></li>
+                <li><a href="contactus.html" class="links">Contact Us</a></li>
+                <li><a href="complaint.html" class="links">Complain</a></li>
+                <li><a href="update prof html.html" class="links">My Profile</a></li>
+            </ul>
+      
+        
+    </header>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Please reach out using the form below or our contact details.</p>
+
+    
+    <form id="contactForm"  onsubmit="return checkFields()" action="contactus.php" method="post">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email">
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message"></textarea>
+
+      <button type="submit" >Send Message</button>
+    </form>
+
+    <div class="details">
+      <h3>Our Location</h3>
+      <p>123 Main Street, Colombo, Sri Lanka</p>
+      <p>Email: info@okinreachhotel.com</p>
+      <p>Phone: +94 77 123 4567</p>
+    </div>
+  </section>
+
+
+
+  <script>
+    function checkFields()
+    {
+      let name = document.getElementById('name').value.trim();
+      let email = document.getElementById('email').value.trim();
+      let message = document.getElementById('message').value.trim();
+
+    if(name ==""|| email == ""|| message == "")
+    {
+      alert("Please enter all the fields");
+      return false;
+    }
+    else
+    {
+      return true;
+    }
+    }
+  </script>
+
+</body>
+</html>

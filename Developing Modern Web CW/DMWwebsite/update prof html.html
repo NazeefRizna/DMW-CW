@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Profile - OkinReach Hotel</title>
+  <link rel="stylesheet" href="update prof css.css"> 
+  <link rel="stylesheet" href="header.css">
+  
+</head>
+<body>
+
+<header>
+
+      <img src="logo.png" height="100px" width="150px">
+
+        
+        <h1 class="head-title">OkinReach Hotel and Banquets</h1>
+        
+        <br>
+        
+            <ul>
+                <li><a href="myHOMEPAGE.html" class="links">Home</a></li>
+                <li><a href="aboutus.html" class="links">Our Hotel</a></li>
+                <li><a href="feedback.html" class="links">Feedback</a></li>
+                <li><a href="ViewRoom.html" class="links">Rooms and Rates</a></li>
+                <li><a href="contactus.html" class="links">Contact Us</a></li>
+                <li><a href="complaint.html" class="links">Complain</a></li>
+                <li><a href="update prof html.html" class="links">My Profile</a></li>
+            </ul>
+      
+        
+    </header>
+
+  <div class="container">
+    <h2>Update Profile</h2>
+
+    
+    <form id="updateForm" onsubmit="return checkFields()" action="updateprof.php" method ="post">
+      <label for="username">Username</label>
+      <input type="text" id="name" name="username" placeholder="Enter new username" >
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" >
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email"  name="email" placeholder="Enter your email" >
+
+      
+
+      <button type="submit" >Update Profile</button>
+
+      
+    </form>
+  </div>
+
+ 
+    
+  <script>
+    let username ;
+    let telephone ;
+    let email ;
+
+    
+    function checkFields()
+    {
+      username = document.getElementById('name').value.trim();
+      telephone = document.getElementById('phone').value.trim();
+      email = document.getElementById('email').value.trim();
+
+    if(username == "" || telephone == ""|| email=="")
+    {
+      alert("Please Enter all fields");
+      return false;
+    }
+    else
+    {
+      return true;
+    }
+    }
+  </script>
+</body>
+</html>

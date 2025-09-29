@@ -1,0 +1,59 @@
+body{
+  padding:0px;
+  margin:0px;
+}
+
+.bookingform {
+  display: flex;
+  justify-content: center;   
+  margin-top: 30px;          
+}
+
+.bookingform form {
+  background: #fff;          
+  padding: 25px 35px;       
+  border-radius: 12px;       
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+  width: 400px;              
+  font-family: Arial, sans-serif;
+}
+
+.bookingform label {
+  font-weight: bold;
+  display: block;           
+  margin-bottom: 6px;
+  color:rgb(233, 183, 90) ;
+}
+
+.bookingform input,
+.bookingform select,.bookingform button {
+  width: 100%;               
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.bookingform input[type="checkbox"] {
+  width: auto;              
+  margin-right: 12px;
+}
+
+.bookingform .checkbox-group {
+  margin-bottom: 15px;
+  
+}
+
+.bookingform label[for^="option"] {
+  font-weight: normal;
+}
+
+#submitbtn{
+    background-color: rgb(233, 183, 90);
+    color: rgb(255, 255, 255);
+}
+
+.check{
+    color:black;
+}
